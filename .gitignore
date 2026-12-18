@@ -1,0 +1,9 @@
+out/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.tar.gz
+.DS_Store
+.env
+.env.*

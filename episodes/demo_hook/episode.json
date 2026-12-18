@@ -1,0 +1,133 @@
+{
+  "title": "The Psychology of Discipline (30s Hook Demo)",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "grain": 0.03,
+  "duration": 30.0,
+  "default_bg": "assets/backgrounds/mountains.jpg",
+  "audio": {
+    "music": "assets/backgrounds/music.mp3",
+    "music_volume": 0.14,
+    "sfx_volume": 0.42
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "type": "character_headline",
+      "pose": "shocked",
+      "side": "left",
+      "accent": "red",
+      "eyebrow": "THE COMFORT TRAP",
+      "headline": "Motivation Is\nLying to You.",
+      "highlight": "Lying",
+      "subtitle": "Every 2 AM promise disappears by 7 AM."
+    },
+    {
+      "start": 2.8,
+      "type": "character_headline",
+      "pose": "thinking",
+      "side": "right",
+      "accent": "orange",
+      "eyebrow": "BRAIN SCIENCE",
+      "headline": "You Are Not Lazy.\nYou Are Conditioned.",
+      "highlight": "Conditioned.",
+      "subtitle": "Your brain was trained to reward comfort — not effort."
+    },
+    {
+      "start": 5.8,
+      "type": "comparison",
+      "title": "Why 99% Quit Before Day 14",
+      "pose": "explaining",
+      "left": {
+        "label": "MOTIVATION",
+        "color": "red",
+        "items": [
+          "Waits to 'feel ready'",
+          "Spikes at midnight, dies at 6 AM",
+          "Collapses on hard days"
+        ]
+      },
+      "right": {
+        "label": "DISCIPLINE",
+        "color": "blue",
+        "items": [
+          "Starts before the mood arrives",
+          "Runs on tiny daily cues",
+          "Turns effort into the reward"
+        ]
+      }
+    },
+    {
+      "start": 9.2,
+      "type": "story_stat",
+      "pose": "shocked",
+      "accent": "orange",
+      "bg_blur": 3,
+      "bg_darken": 0.52,
+      "eyebrow": "REAL PROOF — CLIFF YOUNG",
+      "stat": "544 MILES",
+      "caption": "A 61-year-old farmer beat Olympic pros in rubber boots.",
+      "highlight": "61-year-old farmer",
+      "subcaption": "He didn't run faster. He simply refused to stop."
+    },
+    {
+      "start": 12.4,
+      "type": "story_stat",
+      "pose": "thinking",
+      "accent": "yellow",
+      "bg_blur": 4,
+      "bg_darken": 0.46,
+      "eyebrow": "REAL PROOF — DAVID GOGGINS",
+      "stat": "106 LBS",
+      "caption": "Lost in 90 days when every recruiter laughed at him.",
+      "highlight": "90 days",
+      "subcaption": "Discipline isn't a personality trait. It's a brain loop."
+    },
+    {
+      "start": 15.6,
+      "type": "chapter_card",
+      "number": "01",
+      "accent": "orange",
+      "title": "Rewire the Effort Loop",
+      "highlight": "Effort Loop",
+      "subtitle": "How to make your brain actually crave hard work",
+      "pose": "explaining"
+    },
+    {
+      "start": 18.4,
+      "type": "diagram",
+      "title": "The Discipline Conditioning Loop",
+      "accent": "blue",
+      "pose": "explaining",
+      "takeaway": "Shrink the entry so small your brain can't argue — then reward the start.",
+      "steps": [
+        { "label": "Tiny Cue", "desc": "2-minute frictionless entry", "color": "blue" },
+        { "label": "Start Now", "desc": "Action before emotion", "color": "orange" },
+        { "label": "Micro Win", "desc": "Immediate dopamine hit", "color": "yellow" },
+        { "label": "Identity", "desc": "Brain craves the next rep", "color": "green" }
+      ]
+    },
+    {
+      "start": 23.0,
+      "type": "character_headline",
+      "pose": "explaining",
+      "side": "left",
+      "accent": "blue",
+      "eyebrow": "THE SHIFT",
+      "headline": "Train the Start.\nNot the Mood.",
+      "highlight": "the Start.",
+      "subtitle": "Five minutes of action beats five hours of planning."
+    },
+    {
+      "start": 26.2,
+      "type": "cta_comment",
+      "pose": "thinking",
+      "accent": "orange",
+      "eyebrow": "BE HONEST — COMMENT BELOW",
+      "question": "Which habit are you rebuilding first?",
+      "highlight": "first?",
+      "subtext": "Write it in the comments — naming it makes it real."
+    }
+  ]
+}
